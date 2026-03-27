@@ -1,0 +1,30 @@
+body {
+    background-color: #726b6b;
+    font-family: Arial;
+}
+
+.body {
+    width: 70%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgb(28, 23, 23);
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+}
+
+h3 {
+    text-align: center;
+    color: #666;
+    font-style: oblique;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
